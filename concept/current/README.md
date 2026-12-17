@@ -15,7 +15,8 @@ Dies ist der aktuelle Arbeitsstand des Game Design Documents. Die Detaildateien 
 | [07 – Wirtschaft und Logistik](07-economy.md) | Persönliches Geld, Fahrzeuge und Nachschub |
 | [08 – Charakterfortschritt und Saisons](08-progression.md) | Klassenlose Entwicklung, Serverübergreifung |
 | [09 – Teamspiel und PvP](09-teamplay.md) | Zusammenarbeit, Sanktionen, Missbrauchsschutz |
-| [10 – Entwicklung und Tests](10-roadmap.md) | Prototyp, MVP, Meilensteine, Risiken |
+| [10 – Entwicklung und Tests](10-roadmap.md) | Prototyp, MVP, Meilensteine, Risiken | 
+| [11 – Technik und Plattformen](11-technology.md) | Engine, Grafikziele, Portierbarkeit |
 
 Beschlüsse und offene Fragen: [Entscheidungsprotokoll](../decisions/decision-log.md). Neue Vorschläge kommen zunächst nach [ideas/](../ideas/README.md) oder [revisions/](../revisions/README.md).
 

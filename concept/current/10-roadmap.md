@@ -34,4 +34,4 @@ Eine kompakte Karte, zwei HQs, zwei Teams, ein Einsatzgebiet, Zivilisten, landba
 
 NPC-Wegfindung in Gebäuden, viele gleichzeitige Infizierte, Netzwerk- und CPU-Last, lange Fahrzeiten, kompetitive Fairness, missbrauchbare Prämien, Griefing und Umfang der Karten. Erfassen: Server-Tickzeit, aktive NPC-Anzahl, Evakuierungsdauer, HQ-Fahrzeiten, Punkteverteilung, Anteil nicht kämpfender Beiträge, nächtlicher FOB-Verlust und Spielerabbrüche.
 
-Engine, Zielplattformen, Grafikstil, Serverhosting, Backend, Zielspielerzahl und maximale NPC-Dichte sind offen. Keine Engine-Auswahl ohne technische Bewertung.
+Unreal Engine 5 ist als Engine festgelegt (D14); realistischer, skalierbarer Grafikstil (D15). Konkrete Zielplattformen, Serverhosting, Backend, Zielspielerzahl und maximale NPC-Dichte bleiben offen. Frühzeitig Hardware- und Multiplayer-Lasttests durchführen. Siehe [Technik und Plattformen](11-technology.md).

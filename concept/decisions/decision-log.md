@@ -18,7 +18,9 @@ Stand: 17.12.2026. Nur explizit bestätigte Vorgaben sind als festgelegt zu vers
 | D10 | Mannschaft mit den meisten erfolgreichen Evakuierungen nach drei Tagen gewinnt. |
 | D11 | Keine Klassen; Learning by Doing, saisonaler und serverübergreifender Fortschritt. |
 | D12 | Jeder verdient persönliches Geld für Waffen, Fahrzeuge usw. |
-| D13 | Season vorläufig 120 Tage; endgültige Dauer noch offen. |
+| D13 | Season vorläufig 120 Tage; endgültige Dauer noch offen. | 
+| D14 | 17.12.2026 – Unreal Engine 5 als Game Engine bestätigt. |
+| D15 | 17.12.2026 – Realistischer Grafikstil, breite PC-Kompatibilität als Entwicklungsziel. |
 
 ## Nächste Entscheidungen (Priorität)
 
@@ -32,7 +34,7 @@ Stand: 17.12.2026. Nur explizit bestätigte Vorgaben sind als festgelegt zu vers
 - [ ] **Match:** Reale Dauer, Spieleranzahl, Gleichstand, später Beitritt, Respawn, Ausrüstung bei Tod.
 - [ ] **Teamorganisation:** Squads, Kommandant, Kommunikation.
 - [ ] **Karten:** Größen, erste Karte, Innenräume, ausgewogene HQ-Routen.
-- [ ] **Technik:** Engine, Plattform, Servermodell, anerkannte/private Server, Backend, Lasttests.
+- [ ] **Technik:** UE5-Version, Zielplattformen (einschließlich Prüfung Switch 2/Xbox/PlayStation), Servermodell, anerkannte/private Server, Backend, Lasttests.
 
 ## Vorgeschlagene Startwerte für Tests
 
